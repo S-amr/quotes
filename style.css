@@ -1,0 +1,40 @@
+body{
+    background-color: rgb(210, 238, 249);
+    margin: 0%;
+}
+nav{
+    background-color: rgb(182, 161, 228);
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+nav ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+}
+
+nav li{
+    margin: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: bold;
+    color: rgb(21, 144, 179);
+    transition: all 2s;
+}
+
+a:hover{
+    color: rgb(7, 61, 114);
+    border-bottom: 2px solid black;
+}
+
+
+
+h1{
+    text-align: center;
+    color: black;
+    text-decoration: underline;
+}
